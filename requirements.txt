@@ -1,0 +1,16 @@
+pandas
+sqlalchemy
+tenacity
+urllib3
+cryptography
+pyopenssl
+psycopg2-binary
+#pyjks for linux
+rsa
+alembic
+psycopg2
+sqlalchemy
+sqlalchemy-utils
+fastapi
+uvicorn
+pydantic[email]

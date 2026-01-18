@@ -1,0 +1,16 @@
+databases:
+  localhost:
+    database: pedwh
+    host: 10.3.4.126
+    port: 5432
+    username: x501102
+    password: X50$Btc_usr2
+    query: null
+    stream: false
+    echo: false
+    kerberos: null
+    pool_size: 20
+    max_overflow: 5
+    pool_timeout: 15
+    pool_recycle: 300
+    dialect: postgresql+psycopg2
